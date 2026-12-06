@@ -1,9 +1,6 @@
-/* التنسيق العام للصفحة */
-body {
-    font-family: Arial, sans-serif;
-    direction: rtl;
-    background-color: #f2f5f3;
-    color: #333;
-    margin: 0;
+/* خلفية القائمة العلوية */
+nav {
+    background-color: red;
     padding: 15px;
+    border-radius: 12px;
 }
