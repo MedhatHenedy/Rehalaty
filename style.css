@@ -198,3 +198,6 @@ header p {
 .sidebar-nav[hidden] {
     display: none;
 }
+header h1 {
+    color: green !important;
+}
