@@ -87,3 +87,36 @@ nav button:hover {
     flex: 1;
     min-width: 0;
 }
+
+/* تنسيق رأس البرنامج */
+header {
+    text-align: center;
+    padding: 25px 15px;
+    margin-bottom: 20px;
+    background: #e8f5e9;
+    border-radius: 15px;
+}
+
+/* تنسيق العنوان الرئيسي */
+header h1 {
+    color: #1b5e20;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+/* تنسيق الفقرة أسفل العنوان */
+header p {
+    color: #455a64;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}@media (max-width: 700px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+    }
