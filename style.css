@@ -15,3 +15,7 @@ nav button {
     padding: 10px;
     border: none;
 }
+nav button.active {
+    background-color: green;
+    color: white;
+}
