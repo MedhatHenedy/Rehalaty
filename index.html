@@ -447,6 +447,22 @@ document.querySelectorAll('.pages-container section[id]').forEach(s=>s.hidden=s.
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
  if(page==='history')renderHistory();if(page==='progress')renderProgress();if(page==='analytics')renderAnalytics();if(page==='library')renderBookLibrary();
 }
+const menuToggle = $('menuToggle');
+const sidebarNav = document.querySelector('.sidebar-nav');
+
+// فتح وإغلاق القائمة
+menuToggle.addEventListener('click', () => {
+    sidebarNav.hidden = !sidebarNav.hidden;
+});
+
+// إغلاق القائمة بعد اختيار أي قسم
+sidebarNav.querySelectorAll('button').forEach(button => {
+    button.addEventListener('click', () => {
+        sidebarNav.hidden = true;
+        menuToggle.querySelector('span').textContent = '▼';
+    });
+});
+  
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>switchPage(b.dataset.page)));
 function renderHistory(){
  const host=$('historyList'),filter=$('filterDate').value;
