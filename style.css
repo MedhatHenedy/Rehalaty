@@ -8,3 +8,10 @@ nav {
 nav {
     color: red;
 }
+nav button {
+    background-color: white;
+    color: darkgreen;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+}
