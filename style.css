@@ -2,8 +2,8 @@
 .sidebar-nav {
     display: flex;
     flex-direction: column;
-    width: 220px;
-    padding: 15px;
+    width: 100px;
+    padding: 5px;
     gap: 8px;
 }
 
