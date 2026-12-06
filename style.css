@@ -154,7 +154,7 @@ header p {
 
 /* زر فتح القائمة */
 .menu-toggle {
-    width: 100%;
+    width:max-content;
     padding: 14px 18px;
     background: #1b5e20;
     color: white;
@@ -188,10 +188,10 @@ header p {
 
 /* أزرار الأقسام */
 .sidebar-nav button {
-    width: 100%;
-    text-align: right;
-    padding: 12px;
-    border-radius: 7px;
+    width: max-content;
+min-width: 0;
+max-width: 90vw;
+align-items: flex-start;
 }
 
 /* إخفاء القائمة عند إغلاقها */
