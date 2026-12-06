@@ -1,93 +1,8 @@
 
-/* تحسين العرض على الموبايل */
-@media (max-width: 700px) {
+/* =================================
+   1- التخطيط الرئيسي
+================================= */
 
-    .app-layout {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    
-.sidebar-nav {
-    position: absolute;
-    top: calc(100% + 5px);
-    right: 0;
-
-    width: max-content;
-    min-width: 0;
-    max-width: 90vw;
-
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 4px;
-
-    padding: 8px;
-    margin: 0;
-
-    background: white;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
-
-    z-index: 1000;
-    max-height: 65vh;
-    overflow-y: auto;
-}
-
-.sidebar-nav button {
-    width: auto;
-    min-width: 0;
-    margin: 0;
-    padding: 7px 10px;
-    white-space: nowrap;
-}
-    
-    
-
-    .pages-container {
-        width: 100%;
-    }
-}
-
-.sidebar-nav {
-    display: flex;
-    flex-direction: column;
-    width: 100px;
-    padding: 5px;
-    gap: 8px;
-}
-
-/* خلفية القائمة العلوية */
-nav {
-    background-color: blue;
-    padding: 15px;
-    border-radius: 19px;
-}
-nav button {
-    transition: 1s;
-}
-nav {
-    color: red;
-}
-nav button {
-    background-color: white;
-    color: red;
-    border-radius: 10px;
-    padding: 20px;
-    border: none;
-}
-nav button.active {
-    background-color: green;
-    color: white;
-}
-nav button:hover {
-    background-color: orange;
-    color: white;
-    cursor: pointer;
-}
-
-/* تخطيط القائمة الجانبية ومحتوى الأقسام */
 .app-layout {
     display: flex;
     flex-direction: row;
@@ -96,21 +11,16 @@ nav button:hover {
     direction: rtl;
 }
 
-/* القائمة الجانبية */
-.sidebar-nav {width: max-content;
-min-width: 0;
-max-width: 90vw;
-align-items: flex-start;
-    
-}
-
-/* مساحة محتوى الأقسام */
 .pages-container {
     flex: 1;
     min-width: 0;
 }
 
-/* تنسيق رأس البرنامج */
+
+/* =================================
+   2- رأس البرنامج
+================================= */
+
 header {
     text-align: center;
     padding: 25px 15px;
@@ -119,41 +29,65 @@ header {
     border-radius: 15px;
 }
 
-/* تنسيق العنوان الرئيسي */
 header h1 {
-    color: blue;
+    color: green !important;
     font-size: 30px;
     margin-bottom: 12px;
 }
 
-/* تنسيق الفقرة أسفل العنوان */
 header p {
     color: gray;
     font-size: 16px;
     line-height: 1.8;
     max-width: 700px;
     margin: auto;
-}@media (max-width: 700px) {
-    header h1 {
-        font-size: 23px;
-    }
-
-    header p {
-        font-size: 14px;
-    }
-    }
+}
 
 
-/* الحاوية الرئيسية للقائمة */
+/* =================================
+   3- القائمة العلوية
+================================= */
+
+nav {
+    background-color: blue;
+    color: red;
+    padding: 15px;
+    border-radius: 19px;
+}
+
+nav button {
+    background-color: white;
+    color: red;
+    border-radius: 10px;
+    padding: 20px;
+    border: none;
+    transition: 1s;
+}
+
+nav button.active {
+    background-color: green;
+    color: white;
+}
+
+nav button:hover {
+    background-color: orange;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* =================================
+   4- القائمة الرئيسية المنسدلة
+================================= */
+
 .menu-dropdown {
     position: relative;
-    width: 100%;
+    width: fit-content;
     margin-bottom: 15px;
 }
 
-/* زر فتح القائمة */
 .menu-toggle {
-    width:max-content;
+    width: max-content;
     padding: 14px 18px;
     background: #1b5e20;
     color: white;
@@ -166,64 +100,60 @@ header p {
     align-items: center;
 }
 
-/* القائمة المنسدلة */
+
+/* =================================
+   5- القائمة الجانبية
+================================= */
+
 .sidebar-nav {
-    width: max-content;
-min-width: 0;
-max-width: 90vw;
-align-items: flex-start;
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
+
+    width: max-content;
+    min-width: 0;
+    max-width: 90vw;
+
+    padding: 8px;
+    margin: 0;
     gap: 6px;
-    padding: 12px;
+
     background: white;
     border: 1px solid #ddd;
     border-radius: 10px;
     box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+
     z-index: 1000;
-}
-
-/* أزرار الأقسام */
-.sidebar-nav button {
-    width: auto;
-white-space: nowrap;
-min-width: 0;
-max-width: 90vw;
-align-items: flex-start;
-}
-
-/* إخفاء القائمة عند إغلاقها */
-.sidebar-nav[hidden] {
-    display: none;
-}
-header h1 {
-    color: green !important;
-}
-
-/* جعل القائمة على قد محتواها */
-.sidebar-nav {
-    width: fit-content !important;
-    min-width: fit-content !important;
-    max-width: 90vw;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 8px;
     box-sizing: border-box;
 }
 
-/* جعل كل زر على قد الكلام الموجود بداخله */
 .sidebar-nav button {
-    width: fit-content !important;
+    width: fit-content;
     min-width: 0;
     max-width: 100%;
     flex: 0 0 auto;
+
+    padding: 7px 10px;
+    margin: 0;
     white-space: nowrap;
     box-sizing: border-box;
-    }
+}
 
-/* إصلاح توزيع الصفحة على الموبايل */
+
+/* إخفاء القائمة عند إغلاقها */
+
+.sidebar-nav[hidden] {
+    display: none;
+}
+
+
+/* =================================
+   6- تحسين العرض على الموبايل
+================================= */
+
 @media (max-width: 700px) {
+
+    /* ترتيب الصفحة */
 
     .app-layout {
         display: flex;
@@ -233,10 +163,44 @@ header h1 {
         gap: 12px;
     }
 
+    /* القائمة الرئيسية */
+
     .menu-dropdown {
         width: 100%;
         position: relative;
     }
+
+    .menu-toggle {
+        width: max-content;
+    }
+
+    /* القائمة المنسدلة */
+
+    .sidebar-nav {
+        position: absolute;
+        top: calc(100% + 5px);
+        right: 0;
+
+        width: max-content;
+        min-width: 0;
+        max-width: 90vw;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        max-height: 65vh;
+        overflow-y: auto;
+
+        z-index: 1000;
+    }
+
+    .sidebar-nav button {
+        width: fit-content;
+        white-space: nowrap;
+    }
+
+    /* محتوى الأقسام */
 
     .pages-container {
         display: block;
@@ -247,5 +211,14 @@ header h1 {
         box-sizing: border-box;
     }
 
+    /* تصغير عنوان الصفحة */
+
+    header h1 {
+        font-size: 23px;
     }
 
+    header p {
+        font-size: 14px;
+    }
+
+}
