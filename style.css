@@ -1,6 +1,12 @@
+
+nav {
+    background-color: darkgreen;
+    padding: 15px;
+    border-radius: 12px;
+}
 /* خلفية القائمة العلوية */
 nav {
-    background-color: red;
+    background-color: white;
     padding: 15px;
     border-radius: 12px;
 }
