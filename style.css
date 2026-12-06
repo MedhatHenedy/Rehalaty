@@ -19,3 +19,8 @@ nav button.active {
     background-color: green;
     color: white;
 }
+nav button:hover {
+    background-color: orange;
+    color: white;
+    cursor: pointer;
+}
