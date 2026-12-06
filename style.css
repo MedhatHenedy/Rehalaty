@@ -35,3 +35,27 @@ nav button:hover {
     color: white;
     cursor: pointer;
 }
+
+/* تخطيط القائمة الجانبية ومحتوى الأقسام */
+.app-layout {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+    direction: rtl;
+}
+
+/* القائمة الجانبية */
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    width: 220px;
+    flex-shrink: 0;
+    gap: 8px;
+}
+
+/* مساحة محتوى الأقسام */
+.pages-container {
+    flex: 1;
+    min-width: 0;
+}
