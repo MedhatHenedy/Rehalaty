@@ -222,3 +222,30 @@ header h1 {
     box-sizing: border-box;
     }
 
+/* إصلاح توزيع الصفحة على الموبايل */
+@media (max-width: 700px) {
+
+    .app-layout {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .menu-dropdown {
+        width: 100%;
+        position: relative;
+    }
+
+    .pages-container {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        flex: 1 1 100%;
+        box-sizing: border-box;
+    }
+
+    }
+
