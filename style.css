@@ -5,6 +5,9 @@ nav {
     padding: 15px;
     border-radius: 19px;
 }
+nav button {
+    transition: 1s;
+}
 nav {
     color: red;
 }
