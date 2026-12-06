@@ -17,10 +17,17 @@
         gap: 8px;
     }
 
-    .sidebar-nav button {
-        flex: 0 0 auto;
-        white-space: nowrap;
-    }
+    
+.sidebar-nav button {
+    width: fit-content;
+    min-width: 0;
+    padding: 7px 12px;
+    margin: 2px 0;
+    text-align: right;
+    border-radius: 7px;
+    white-space: nowrap;
+}
+    
 
     .pages-container {
         width: 100%;
