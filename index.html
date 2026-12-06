@@ -431,7 +431,9 @@ function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function fmt(n){return Number(n||0).toLocaleString('ar-EG')}
 function total(id){return Object.values(state.days).reduce((a,d)=>a+(Number(d[id])||0),0)}
 function switchPage(page){
- document.querySelectorAll('main>section[id]').forEach(s=>s.hidden=s.id!==page);
+ 
+document.querySelectorAll('.pages-container section[id]').forEach(s=>s.hidden=s.id!==page);
+
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
  if(page==='history')renderHistory();if(page==='progress')renderProgress();if(page==='analytics')renderAnalytics();if(page==='library')renderBookLibrary();
 }
