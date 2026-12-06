@@ -120,3 +120,58 @@ header p {
         font-size: 14px;
     }
     }
+
+
+/* الحاوية الرئيسية للقائمة */
+.menu-dropdown {
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* زر فتح القائمة */
+.menu-toggle {
+    width: 100%;
+    padding: 14px 18px;
+    background: #1b5e20;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* القائمة المنسدلة */
+.sidebar-nav {
+    position: absolute;
+    top: calc(100% + 5px);
+    right: 0;
+    width: 100%;
+    max-height: 65vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+    z-index: 1000;
+}
+
+/* أزرار الأقسام */
+.sidebar-nav button {
+    width: 100%;
+    text-align: right;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+/* إخفاء القائمة عند إغلاقها */
+.sidebar-nav[hidden] {
+    display: none;
+}
