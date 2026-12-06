@@ -453,6 +453,10 @@ const sidebarNav = document.querySelector('.sidebar-nav');
 // فتح وإغلاق القائمة
 menuToggle.addEventListener('click', () => {
     sidebarNav.hidden = !sidebarNav.hidden;
+
+    menuToggle.querySelector('span').textContent =
+        sidebarNav.hidden ? '▼' : '▲';
+
 });
 
 // إغلاق القائمة بعد اختيار أي قسم
